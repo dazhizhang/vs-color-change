@@ -12,3 +12,4 @@
 点击右下角的 Save 按钮保存。
 
 改完后，关闭 Options 窗口，重新按 F5 运行你的程序，Watch 窗口和 Call Stack 应该就会变成浅色背景了。
+<img width="958" height="586" alt="Screen Shot 2026-03-29 at 7 24 15 PM" src="https://github.com/user-attachments/assets/2702427a-551d-4922-97e8-0778b7ff74be" />
